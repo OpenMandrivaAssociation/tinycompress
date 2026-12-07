@@ -4,11 +4,11 @@
 
 Name:		tinycompress
 Version:	1.2.16
-Release:	1
+Release:	2
 Summary:	Userspace Interface to Kernel ALSA Compressed Audio APIs
 Group:		Sound/Utilities
 License:	BSD and LGPLv2
-URL:		https://alsa-project.org/
+URL:		https://github.com/alsa-project/tinycompress
 Source0:	ftp://ftp.alsa-project.org/pub/tinycompress/%{name}-%{version}.tar.bz2
 BuildRequires:	autoconf
 BuildRequires:	automake
